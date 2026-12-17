@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>local.wa-export.check</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__HOME__/Applications/WAExport.app/Contents/MacOS/WAExport</string>
+    <string>--check</string>
+  </array>
+  <key>AssociatedBundleIdentifiers</key><string>local.wa-export</string>
+  <key>StartCalendarInterval</key>
+  <dict><key>Minute</key><integer>30</integer></dict>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/wa-export/check.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/wa-export/check.log</string>
+</dict>
+</plist>
